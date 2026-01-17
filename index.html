@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Shopping Cart JS Project</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Smartfonlar Do'koni</h1>
+
+    <div id="product-list" class="products-grid"></div>
+
+    <hr>
+
+    <div class="cart-section">
+        <h2>Xarid Savatchasi</h2>
+        <div id="cart-items"></div>
+        <div class="cart-footer">
+            <h3>Umumiy: $<span id="total-price">0</span></h3>
+            <button onclick="ShoppingCart.clearCart()" class="btn-clear">Savatchani tozalash</button>
+        </div>
+    </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
